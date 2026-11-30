@@ -1,4 +1,3 @@
-person = {"name": "view", "age": 20}
+mid = (10 + 10) // 2
 
-
-print(hasattr(person, "view"))
+print(mid)

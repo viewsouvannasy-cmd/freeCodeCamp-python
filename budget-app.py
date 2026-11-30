@@ -74,6 +74,7 @@ class Category:
 
 def create_spend_chart(categories):
     chart_header = "Percentage spent by category\n"
+
     total_spend = sum(category.get_total_spend() for category in categories)
     percentage_list = []
     total_name_length = 0
